@@ -1,27 +1,110 @@
 # Demarcus Collins
-**Creative Technologist & AI Solutions Specialist**
+### Creative Technologist & AI Solutions Specialist
 
-I build web applications that let people interact with information through a phone call, a document upload, or a camera. I’m open to roles in creative technology, applied AI, and workflow automation.
+**Atlanta, Georgia · Open to Atlanta-based and remote opportunities**
 
-[Email me](mailto:turboresponsehq@gmail.com) · [Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio) · [Turbo Response](https://turboresponsehq.ai)
+I design and build digital products at the intersection of applied AI, business automation and creative technology. As the founder of Turbo Response, I translate business problems and creative concepts into applications, integrations and interactive experiences.
 
-## Featured work
+I lead product direction, system architecture, AI-assisted implementation, integration testing and deployment.
 
-### Money Bosses Atlanta Archives · Garment recognition scanner
+[Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio) · [Technical repository](https://github.com/turboresponsehq-sudo/turbo-response) · [Turbo Response](https://turboresponsehq.ai) · [Email](mailto:turboresponsehq@gmail.com)
 
-I’m building a way to explore Atlanta’s cultural history through the artwork printed on clothing.
+---
 
-- **Implemented in the prototype** — The [mobile scanner](https://turboresponsehq.ai/atlanta-archives) uses OpenCV.js and ORB feature matching to identify artwork through a phone camera. It compares live frames with reference images saved on that device in IndexedDB and displays the matching design.
-- **In development** — Connecting each recognized design to music, video, interviews, and archive stories.
+## Selected work
 
-### Turbo Response · Deployed on Render
+### 01 — Money Bosses Atlanta Archives | Interactive apparel
+**Deployed recognition prototype · Creative technology / computer vision**
 
-I designed and deployed a case management platform that helps teams [collect intake details](https://turboresponsehq.ai/turbo-intake), organize evidence, and search reference documents.
+**Challenge:** Turn physical clothing into an interactive medium for Atlanta's cultural history.
 
-- **Voice agents** — Built a phone intake agent that answers questions using Google Drive documents indexed in xAI Collections for retrieval-augmented generation (RAG). I also integrated OpenAI’s Realtime API for browser voice sessions.
-- **Document AI** — Built a vision pipeline that extracts names, dates, and organizations from screenshots and categorizes them for review.
-- **Automation** — Configured GitHub Actions to run daily research scans, create follow-up issues, and compile weekly reports.
+**Solution:** A mobile browser scanner uses the phone camera and OpenCV.js ORB feature matching to compare garment artwork against reference images stored in IndexedDB. Recognition triggers a visual unlock experience and audio cue.
 
-## How I build
+**My contribution:** Product concept, interaction design, recognition workflow, AI-assisted implementation and deployment.
 
-I work across **TypeScript, React, Node.js, Express, tRPC, MySQL, and Amazon S3**. I use AI coding assistants to prototype, write code, and debug. I own the product decisions, architecture, integration testing, and deployment.
+**Current status:** Recognition code is implemented and deployed. Reference images currently require device-level setup; real-garment testing and linked music, video and stories are next steps. Multimedia playback is not yet implemented.
+
+**Technology:** React, TypeScript, OpenCV.js, browser camera APIs, Canvas, IndexedDB.
+
+[Scanner prototype](https://turboresponsehq.ai/atlanta-archives) · [Recognition source code](https://github.com/turboresponsehq-sudo/turbo-response/blob/2c3b9038e1934889e6cba6de89d7891b3350eeed/client/src/zakhy/pages/AtlantaArchiveScanner.tsx)
+
+### 02 — Turbo Response | AI-enabled operations platform
+**Deployed application · Full-stack systems / business automation**
+
+**Challenge:** Intake, evidence, contact records and reference documents are often fragmented across multiple tools.
+
+**Solution:** A full-stack platform combining case intake, evidence organization, document extraction, business audit workflows and CRM integration. Document AI extracts structured information from screenshots for review. Automation workflows support research, follow-ups and reporting.
+
+**My contribution:** Product architecture, data and API integration, workflow design, AI-assisted implementation, testing and deployment.
+
+**Technology:** React, TypeScript, Node.js, Express, tRPC, MySQL, Drizzle ORM, Amazon S3, GitHub Actions and Render.
+
+[Public website](https://turboresponsehq.ai) · [Source repository](https://github.com/turboresponsehq-sudo/turbo-response)
+
+### 03 — AI Voice & Knowledge Retrieval | Conversational interfaces
+**Implemented within Turbo Response · Applied AI / API integration**
+
+**Challenge:** Make business knowledge accessible through natural conversation instead of manual document searches.
+
+**Solution:** Voice intake and browser-based conversation interfaces integrate retrieval-augmented generation (RAG), document knowledge sources and voice APIs. The documented implementation includes Google Drive knowledge synchronization, xAI Collections and OpenAI Realtime API integration.
+
+**My contribution:** Conversation workflow, knowledge retrieval design, API integration and reliability iteration.
+
+**Technology:** Voice APIs, LLM integration, RAG, Google Drive and TypeScript.
+
+[Technical documentation and source](https://github.com/turboresponsehq-sudo/turbo-response)
+
+### 04 — Atlanta Impact Intelligence | Civic data experience
+**Deployed demonstration · Geospatial data / digital product**
+
+**Challenge:** Make geographic and community information easier to navigate.
+
+**Solution:** A civic technology prototype uses district geometry and Census TIGERweb data, with caching to improve upstream request reliability.
+
+**My contribution:** Product direction, interactive data experience, AI-assisted development and deployment iteration.
+
+**Technology:** Geospatial APIs, data visualization, web applications and caching.
+
+[View demonstration](https://atl-impact-intelligence-demo.onrender.com/)
+
+### 05 — Government Contract OS | Procurement workflow
+**Prototype · Product design / workflow automation**
+
+A procurement-oriented interface designed to simplify opportunity discovery and contract workflow navigation. This project demonstrates translating a complex business process into a structured digital experience. Client-specific demonstrations and information are not shared here.
+
+### 06 — Creator Automations | Creator-facing digital products
+**Deployed preview · Creative systems / digital experience**
+
+Creator-oriented web experiences that bring brand discovery and digital workflows together. Demonstrates rapid prototyping, product design, web implementation and deployment.
+
+[Bio hub preview](https://creator-automations-bio-hub.onrender.com/)
+
+---
+
+## Technical capabilities
+
+| Specialization | Technologies and practices |
+| --- | --- |
+| Applied AI | LLM integration, RAG, prompt design, voice agents, document extraction, computer vision |
+| Application development | React, TypeScript, Node.js, Express, tRPC, REST APIs, Tailwind CSS, Vite |
+| Data & integrations | MySQL, Drizzle ORM, Amazon S3, Google Drive, CRM integrations, browser storage |
+| Automation | Event-driven workflows, research and reporting workflows, GitHub Actions |
+| Creative technology | Mobile camera interfaces, interactive storytelling, OpenCV.js, digital prototypes |
+| Delivery & quality | GitHub, Render, deployment troubleshooting, integration testing, Vitest, iterative QA |
+
+## How I work
+
+1. Identify the user or business problem and define the desired outcome.
+2. Design the product experience, architecture, data flow and integrations.
+3. Direct AI-assisted implementation; inspect code, test workflows and debug issues.
+4. Deploy, evaluate and refine against real requirements.
+
+I use AI coding assistants as part of my development workflow and take responsibility for product decisions, integration and delivery. Project descriptions distinguish implemented code, deployed demonstrations and planned functionality; deployment status alone does not establish end-to-end performance.
+
+## Career interests
+
+Creative Technologist · AI Solutions Specialist · AI Implementation Specialist · Automation Specialist · Digital Product Specialist · Solutions Engineer
+
+I am especially interested in opportunities connecting AI, digital products, media, culture and business operations.
+
+**Let's connect:** [Email](mailto:turboresponsehq@gmail.com) · [Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio)
