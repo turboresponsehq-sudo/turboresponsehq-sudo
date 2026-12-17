@@ -3,13 +3,27 @@
 
 **Atlanta, Georgia · Open to Atlanta-based and remote opportunities**
 
-I design and build digital products at the intersection of applied AI, business automation and creative technology. As the founder of Turbo Response, I translate business problems and creative concepts into applications, integrations and interactive experiences.
+I am an applied AI builder and creative technologist focused on **AI agents, business process automation, API integrations and interactive digital products**. As the founder of Turbo Response, I translate real-world business problems and creative concepts into deployed applications, workflows and prototypes.
 
-I lead product direction, system architecture, AI-assisted implementation, integration testing and deployment.
+I lead product direction, solution architecture, AI-assisted implementation, integration testing and deployment. I am interested in full-time and contract opportunities in Atlanta or remote, particularly at AI product companies, creative agencies, music and media companies, and culture-oriented brands.
+
+**Core skills:** Generative AI · Agentic workflows · Voice AI · Retrieval-augmented generation (RAG) · LLM integration · Computer vision · Workflow automation · CRM integration · Full-stack web applications · Creative technology
 
 [Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio) · [Technical repository](https://github.com/turboresponsehq-sudo/turbo-response) · [Turbo Response](https://turboresponsehq.ai) · [Email](mailto:turboresponsehq@gmail.com)
 
 ---
+
+## Featured technical case studies
+
+| Project | Specialization | Evidence |
+| --- | --- | --- |
+| [AI Voice Agent Framework](case-studies/ai-voice-agent-framework.md) | Conversational AI, RAG, API integration | Implemented in Turbo Response |
+| [Interactive Apparel Recognition](case-studies/interactive-apparel-recognition.md) | Computer vision, mobile interaction, creative technology | Deployed prototype |
+| [AI Business Intelligence Auditor](case-studies/ai-business-intelligence-auditor.md) | LLM integration, structured reports, workflow automation | Implemented in Turbo Response |
+| [Creative Automation Systems](case-studies/creative-automation-systems.md) | Digital products, creator experiences, automation | Deployed preview |
+| [AI Opportunity Intelligence](case-studies/ai-opportunity-intelligence.md) | Agentic research, prioritization, human-in-the-loop automation | Personal workflow case study |
+
+Each case study explains the business problem, technical approach, my contributions, evidence and current limitations. These are documentation showcases, not claims that all five are standalone production products.
 
 ## Selected work
 
@@ -103,8 +117,8 @@ I use AI coding assistants as part of my development workflow and take responsib
 
 ## Career interests
 
-Creative Technologist · AI Solutions Specialist · AI Implementation Specialist · Automation Specialist · Digital Product Specialist · Solutions Engineer
+Creative Technologist · Applied AI Specialist · AI Solutions Specialist · AI Implementation Specialist · AI Automation Specialist · AI Agent / Workflow Specialist · Digital Product Specialist · Solutions Engineer
 
-I am especially interested in opportunities connecting AI, digital products, media, culture and business operations.
+I am especially interested in opportunities connecting AI, digital products, media, music, streetwear, sports, culture and business operations. My focus is practical AI adoption: translating requirements into useful experiences, integrating tools and evaluating the resulting workflows.
 
 **Let's connect:** [Email](mailto:turboresponsehq@gmail.com) · [Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio)
