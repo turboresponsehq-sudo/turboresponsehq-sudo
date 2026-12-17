@@ -22,3 +22,7 @@ The public bio-hub preview demonstrates the digital experience. This case study 
 **Capabilities:** Creative technology, digital product design, web development, workflow automation, audience engagement, prototyping.
 
 [Creator bio hub preview](https://creator-automations-bio-hub.onrender.com/) · [Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio)
+
+## Public code example
+
+See `routeCreatorInquiry` in the [illustrative workflow samples](../examples/workflow-patterns.mjs), with [synthetic tests](../examples/workflow-patterns.test.mjs). This is a newly written educational demonstration of the design pattern, not extracted production code.
