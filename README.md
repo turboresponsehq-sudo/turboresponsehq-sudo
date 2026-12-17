@@ -9,7 +9,7 @@ I lead product direction, solution architecture, AI-assisted implementation, int
 
 **Core skills:** Generative AI · Agentic workflows · Voice AI · Retrieval-augmented generation (RAG) · LLM integration · Computer vision · Workflow automation · CRM integration · Full-stack web applications · Creative technology
 
-[Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio) · [Technical repository](https://github.com/turboresponsehq-sudo/turbo-response) · [Turbo Response](https://turboresponsehq.ai) · [Email](mailto:turboresponsehq@gmail.com)
+[Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio) · [Public code samples](examples/README.md) · [Turbo Response](https://turboresponsehq.ai) · [Email](mailto:turboresponsehq@gmail.com)
 
 ---
 
@@ -24,6 +24,12 @@ I lead product direction, solution architecture, AI-assisted implementation, int
 | [AI Opportunity Intelligence](case-studies/ai-opportunity-intelligence.md) | Agentic research, prioritization, human-in-the-loop automation | Personal workflow case study |
 
 Each case study explains the business problem, technical approach, my contributions, evidence and current limitations. These are documentation showcases, not claims that all five are standalone production products.
+
+## Public technical examples
+
+[Browse the code samples](examples/README.md) · [Source](examples/workflow-patterns.mjs) · [Runnable tests](examples/workflow-patterns.test.mjs)
+
+Five newly written JavaScript examples illustrate retrieval confidence, recognition ambiguity, structured report validation, inquiry routing and opportunity prioritization using synthetic inputs. They are simplified portfolio examples, not production source or full implementations. Commercial application code is private.
 
 ## Selected work
 
@@ -40,7 +46,7 @@ Each case study explains the business problem, technical approach, my contributi
 
 **Technology:** React, TypeScript, OpenCV.js, browser camera APIs, Canvas, IndexedDB.
 
-[Scanner prototype](https://turboresponsehq.ai/atlanta-archives) · [Recognition source code](https://github.com/turboresponsehq-sudo/turbo-response/blob/2c3b9038e1934889e6cba6de89d7891b3350eeed/client/src/zakhy/pages/AtlantaArchiveScanner.tsx)
+[Scanner prototype](https://turboresponsehq.ai/atlanta-archives) · [Recognition case study](case-studies/interactive-apparel-recognition.md)
 
 ### 02 — Turbo Response | AI-enabled operations platform
 **Deployed application · Full-stack systems / business automation**
@@ -53,7 +59,7 @@ Each case study explains the business problem, technical approach, my contributi
 
 **Technology:** React, TypeScript, Node.js, Express, tRPC, MySQL, Drizzle ORM, Amazon S3, GitHub Actions and Render.
 
-[Public website](https://turboresponsehq.ai) · [Source repository](https://github.com/turboresponsehq-sudo/turbo-response)
+[Public website](https://turboresponsehq.ai) · [Business intelligence case study](case-studies/ai-business-intelligence-auditor.md)
 
 ### 03 — AI Voice & Knowledge Retrieval | Conversational interfaces
 **Implemented within Turbo Response · Applied AI / API integration**
@@ -66,7 +72,7 @@ Each case study explains the business problem, technical approach, my contributi
 
 **Technology:** Voice APIs, LLM integration, RAG, Google Drive and TypeScript.
 
-[Technical documentation and source](https://github.com/turboresponsehq-sudo/turbo-response)
+[Voice AI case study](case-studies/ai-voice-agent-framework.md)
 
 ### 04 — Atlanta Impact Intelligence | Civic data experience
 **Deployed demonstration · Geospatial data / digital product**
