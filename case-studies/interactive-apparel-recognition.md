@@ -29,4 +29,8 @@ Test lighting, viewing distance, camera permissions, similar artwork, false matc
 
 **Technologies:** Computer vision, OpenCV.js, ORB, Canvas, IndexedDB, mobile web, React, TypeScript.
 
-[Prototype](https://turboresponsehq.ai/atlanta-archives) · [Recognition code snapshot](https://github.com/turboresponsehq-sudo/turbo-response/blob/2c3b9038e1934889e6cba6de89d7891b3350eeed/client/src/zakhy/pages/AtlantaArchiveScanner.tsx)
+[Prototype](https://turboresponsehq.ai/atlanta-archives)
+
+## Public code example
+
+See `classifyRecognition` in the [illustrative workflow samples](../examples/workflow-patterns.mjs), with [synthetic tests](../examples/workflow-patterns.test.mjs). This is a newly written educational demonstration of the design pattern, not extracted production code.
