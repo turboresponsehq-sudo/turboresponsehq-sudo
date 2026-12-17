@@ -29,3 +29,7 @@ Track relevant opportunities surfaced, duplicates, missed messages and false pos
 **Capabilities:** AI agents, agentic workflows, research automation, information retrieval, prioritization, human-in-the-loop review.
 
 [Creative portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio)
+
+## Public code example
+
+See `prioritizeOpportunities` in the [illustrative workflow samples](../examples/workflow-patterns.mjs), with [synthetic tests](../examples/workflow-patterns.test.mjs). This is a newly written educational demonstration of the design pattern, not extracted production code.
