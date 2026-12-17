@@ -30,4 +30,8 @@ Test knowledge-grounded answers, missing-information behavior, escalation, synch
 
 **Technologies:** TypeScript, Node.js, React, voice AI, LLM APIs, RAG, Google Drive, xAI Collections.
 
-[Technical repository](https://github.com/turboresponsehq-sudo/turbo-response) · [Portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio)
+[Portfolio](https://turboresponsehq.ai/zakhybuildsai/portfolio)
+
+## Public code example
+
+See `chooseKnowledgeAnswer` in the [illustrative workflow samples](../examples/workflow-patterns.mjs), with [synthetic tests](../examples/workflow-patterns.test.mjs). This is a newly written educational demonstration of the design pattern, not extracted production code.
