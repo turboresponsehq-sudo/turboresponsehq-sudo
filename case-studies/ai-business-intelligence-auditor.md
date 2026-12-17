@@ -29,4 +29,8 @@ A public website is not a complete picture of an organization's operations. Reco
 
 **Technologies:** Node.js, TypeScript, Cheerio, LLM APIs, structured outputs, Nodemailer, React, tRPC.
 
-[Technical repository](https://github.com/turboresponsehq-sudo/turbo-response) · [Turbo Response](https://turboresponsehq.ai)
+[Turbo Response](https://turboresponsehq.ai)
+
+## Public code example
+
+See `validateAudit` in the [illustrative workflow samples](../examples/workflow-patterns.mjs), with [synthetic tests](../examples/workflow-patterns.test.mjs). This is a newly written educational demonstration of the design pattern, not extracted production code.
